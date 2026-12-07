@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
-title: "pqcplan: decision support for scheduling the post-quantum migration"
+title: "pqcplan: scheduling the migration of cryptographic assets to post-quantum cryptography"
 authors:
   - family-names: Yanes-Perez
     given-names: Carlos
