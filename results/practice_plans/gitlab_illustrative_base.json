@@ -1,0 +1,333 @@
+{
+ "instance": "gitlab_illustrative",
+ "variant": "base",
+ "T": 15,
+ "method": "cpsat",
+ "status": "OPTIMAL",
+ "exposure": 2138287.5999100045,
+ "plan": {
+  "alertmanager": {
+   "start": 0,
+   "end": 1,
+   "team": [
+    "sre2"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "certmgr": {
+   "start": 0,
+   "end": 2,
+   "team": [
+    "pki"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 3
+  },
+  "gitaly": {
+   "start": 3,
+   "end": 5,
+   "team": [
+    "dev1"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "grafana": {
+   "start": 1,
+   "end": 2,
+   "team": [
+    "sre2"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "ldap": {
+   "start": 6,
+   "end": 7,
+   "team": [
+    "pki"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "nginx": {
+   "start": 2,
+   "end": 3,
+   "team": [
+    "sre1"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "pages": {
+   "start": 2,
+   "end": 3,
+   "team": [
+    "pki"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "postgres": {
+   "start": 9,
+   "end": 11,
+   "team": [
+    "dba"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "prometheus": {
+   "start": 2,
+   "end": 3,
+   "team": [
+    "sre2"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "puma": {
+   "start": 5,
+   "end": 7,
+   "team": [
+    "dev1"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "redis": {
+   "start": 6,
+   "end": 7,
+   "team": [
+    "dba"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "registry": {
+   "start": 3,
+   "end": 5,
+   "team": [
+    "sre2"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "runner": {
+   "start": 3,
+   "end": 5,
+   "team": [
+    "sre1"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "shell": {
+   "start": 2,
+   "end": 4,
+   "team": [
+    "dev2"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "sidekiq": {
+   "start": 0,
+   "end": 2,
+   "team": [
+    "dev2"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "smtp": {
+   "start": 0,
+   "end": 1,
+   "team": [
+    "sre1"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "storage": {
+   "start": 0,
+   "end": 1,
+   "team": [
+    "dba"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "vault": {
+   "start": 0,
+   "end": 3,
+   "team": [
+    "dev1"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 3
+  },
+  "workhorse": {
+   "start": 1,
+   "end": 2,
+   "team": [
+    "sre1"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  }
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "instance": "gen_n40_w5_s6",
+ "variant": "base",
+ "T": 54,
+ "method": "cpsat",
+ "status": "OPTIMAL",
+ "exposure": 1407788.4686860102,
+ "plan": {
+  "a0000": {
+   "start": 0,
+   "end": 2,
+   "team": [
+    "w01"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 2
+  },
+  "a0001": {
+   "start": 3,
+   "end": 7,
+   "team": [
+    "w04"
+   ],
+   "p": 4,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "a0002": {
+   "start": 0,
+   "end": 3,
+   "team": [
+    "w04"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 3
+  },
+  "a0003": {
+   "start": 3,
+   "end": 5,
+   "team": [
+    "w01",
+    "w02"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 5
+  },
+  "a0004": {
+   "start": 8,
+   "end": 15,
+   "team": [
+    "w00"
+   ],
+   "p": 7,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 15
+  },
+  "a0005": {
+   "start": 5,
+   "end": 8,
+   "team": [
+    "w00"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 8
+  },
+  "a0006": {
+   "start": 29,
+   "end": 34,
+   "team": [
+    "w00"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 34
+  },
+  "a0007": {
+   "start": 25,
+   "end": 29,
+   "team": [
+    "w00"
+   ],
+   "p": 4,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 29
+  },
+  "a0008": {
+   "start": 15,
+   "end": 20,
+   "team": [
+    "w00"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 20
+  },
+  "a0009": {
+   "start": 23,
+   "end": 25,
+   "team": [
+    "w00"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 25
+  },
+  "a0010": {
+   "start": 0,
+   "end": 5,
+   "team": [
+    "w00"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "a0011": {
+   "start": 20,
+   "end": 23,
+   "team": [
+    "w00"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 23
+  },
+  "a0012": {
+   "start": 13,
+   "end": 16,
+   "team": [
+    "w03"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 20
+  },
+  "a0013": {
+   "start": 12,
+   "end": 15,
+   "team": [
+    "w04"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 15
+  },
+  "a0014": {
+   "start": 7,
+   "end": 12,
+   "team": [
+    "w04"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "a0015": {
+   "start": 15,
+   "end": 20,
+   "team": [
+    "w04"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 54
+  },
+  "a0016": {
+   "start": 8,
+   "end": 13,
+   "team": [
+    "w03"
+   ],
+   "p": 5,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 13
+  },
+  "a0017": {
+   "start": 7,
+   "end": 13,
+   "team": [
+    "w02"
+   ],
+   "p": 6,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 13
+  },
+  "a0018": {
+   "start": 13,
+   "end": 15,
+   "team": [
+    "w02"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 15
+  },
+  "a0019": {
+   "start": 0,
+   "end": 7,
+   "team": [
+    "w03"
+   ],
+   "p": 7,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "a0020": {
+   "start": 0,
+   "end": 3,
+   "team": [
+    "w02"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 3
+  },
+  "a0021": {
+   "start": 25,
+   "end": 27,
+   "team": [
+    "w04"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 27
+  },
+  "a0022": {
+   "start": 23,
+   "end": 25,
+   "team": [
+    "w02"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 25
+  },
+  "a0023": {
+   "start": 16,
+   "end": 19,
+   "team": [
+    "w03"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 20
+  },
+  "a0024": {
+   "start": 29,
+   "end": 30,
+   "team": [
+    "w02"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 54
+  },
+  "a0025": {
+   "start": 5,
+   "end": 7,
+   "team": [
+    "w02"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 7
+  },
+  "a0026": {
+   "start": 31,
+   "end": 39,
+   "team": [
+    "w01"
+   ],
+   "p": 8,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 39
+  },
+  "a0027": {
+   "start": 14,
+   "end": 16,
+   "team": [
+    "w01"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 16
+  },
+  "a0028": {
+   "start": 17,
+   "end": 23,
+   "team": [
+    "w01"
+   ],
+   "p": 6,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 23
+  },
+  "a0029": {
+   "start": 9,
+   "end": 11,
+   "team": [
+    "w01"
+   ],
+   "p": 2,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 12
+  },
+  "a0030": {
+   "start": 5,
+   "end": 8,
+   "team": [
+    "w01"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 8
+  },
+  "a0031": {
+   "start": 8,
+   "end": 9,
+   "team": [
+    "w01"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 13
+  },
+  "a0032": {
+   "start": 2,
+   "end": 3,
+   "team": [
+    "w01"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 3
+  },
+  "a0033": {
+   "start": 30,
+   "end": 31,
+   "team": [
+    "w01"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 31
+  },
+  "a0034": {
+   "start": 24,
+   "end": 30,
+   "team": [
+    "w01"
+   ],
+   "p": 6,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 30
+  },
+  "a0035": {
+   "start": 11,
+   "end": 14,
+   "team": [
+    "w01"
+   ],
+   "p": 3,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 14
+  },
+  "a0036": {
+   "start": 16,
+   "end": 17,
+   "team": [
+    "w01"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 23
+  },
+  "a0037": {
+   "start": 7,
+   "end": 8,
+   "team": [
+    "w03"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 8
+  },
+  "a0038": {
+   "start": 23,
+   "end": 24,
+   "team": [
+    "w01"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 25
+  },
+  "a0039": {
+   "start": 20,
+   "end": 21,
+   "team": [
+    "w04"
+   ],
+   "p": 1,
+   "learned": false,
+   "proxy": false,
+   "proxy_worker": null,
+   "proxy_start": null,
+   "proxy_end": null,
+   "retire_worker": null,
+   "retire_start": null,
+   "retire_end": null,
+   "cutover": 54
+  }
+ }
+}

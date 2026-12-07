@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "pqcplan: decision support for scheduling the post-quantum migration"
+authors:
+  - family-names: Yanes-Perez
+    given-names: Carlos
+    orcid: "https://orcid.org/0009-0001-9575-0503"
+    affiliation: "Universidad de La Laguna; Atlantis Technology"
+  - family-names: Caballero-Gil
+    given-names: Pino
+    affiliation: "Universidad de La Laguna"
+  - family-names: Reboso-Morales
+    given-names: Héctor
+    affiliation: "Universidad de La Laguna; Atlantis Technology"
+license: MIT
+version: "1.2.0"
+date-released: "2026-12-07"
+preferred-citation:
+  type: article
+  title: "Scheduling the Migration of Cryptographic Assets to Post-Quantum Cryptography to Minimise Quantum Exposure"
+  authors:
+    - family-names: Yanes-Perez
+      given-names: Carlos
+    - family-names: Caballero-Gil
+      given-names: Pino
+    - family-names: Reboso-Morales
+      given-names: Héctor
+  journal: "IEEE Transactions on Information Forensics and Security"
+  status: submitted
+  year: 2026
