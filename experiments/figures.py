@@ -1,7 +1,7 @@
 """Figures of the paper, in journal format (Elsevier, Decision Support Systems).
 
   fig1a_example_graph   Fig. 1a: dependency graph of the 7-asset example
-  fig1b_example_plans   Fig. 1b: staff usage with current practice (criticality) and
+  fig1b_example_plans   Fig. 1b: staff usage with the criticality order and
                         with the plan of the model
   fig7a_rules           Fig. 2: exposure avoided by the model against each rule
                         (generated instances; results/practice.csv)
@@ -85,7 +85,7 @@ L = {
     "cluster": "Cluster (strongly connected component)",
     "release": "$r$ = vendor release date (month)",
     "dl": "$d$ / $\\bar\\rho$: duration (months) /\nmean delay cost (k€ per month)",
-    "practice": "Current practice (order by criticality): exposure {} k€",
+    "practice": "Criticality order: exposure {} k€",
     "model_plan": "Model (optimal plan): exposure {} k€",
     # Fig. 7
     "rules": {"criticality": "Criticality", "smith": "Smith", "mosca": "Mosca\n($x+y$)",
@@ -93,10 +93,10 @@ L = {
               "best": "Best\nrule", "pqc": "PQC\nPlanner"},
     "red": "Exposure avoided by the model (%)", "inst": "instance",
     "err": "Width of the error in the risk parameters",
-    "vs_crit": "vs criticality", "vs_best3": "vs best rule", "vs_pqc": "vs PQC Planner", "median": "median", "mean": "mean",
+    "vs_crit": "vs criticality", "vs_road": "vs EU roadmap", "vs_best3": "vs best rule", "vs_pqc": "vs PQC Planner", "median": "median", "mean": "mean",
     "none": "none",
     # Fig. 8
-    "model": "Model", "crit": "Criticality", "best_rule": "Best rule",
+    "model": "Model", "crit": "Criticality", "roadmap_rule": "EU roadmap", "best_rule": "Best rule",
     "team": "Team size (people)", "avoid": "Avoidable exposure (M€)",
     "save": "Exposure saved (M€)", "all": "All vendors", "rel": "month {}",
     "assets": {"ad": "Active Directory", "hsm": "HSM", "his": "EHR (HIS)", "hl7": "HL7/FHIR engine",
@@ -408,15 +408,15 @@ def fig7_rules_error(width_a=ONE_COL, width_b=90 * MM):
         grp[(f(r["level"]), r["instance"], r["draw"])][r["plan"]] = f(r["exposure"])
     rk = [k for k in ("criticality", "smith", "lft", "mosca", "mosca_criticality", "roadmap")
           if any(r["plan"] == k for r in er)]
-    red = defaultdict(lambda: {"crit": [], "best": [], "pqc": []})
+    red = defaultdict(lambda: {"road": [], "best": [], "pqc": []})
     for (lev, _, _), d in grp.items():
         if "model" in d and all(k in d for k in rk):
-            red[lev]["crit"].append(100 * (1 - d["model"] / d["criticality"]))
+            red[lev]["road"].append(100 * (1 - d["model"] / d["roadmap"]))
             red[lev]["best"].append(100 * (1 - d["model"] / min(d[k] for k in rk)))
             if "pqc_planner" in d:
                 red[lev]["pqc"].append(100 * (1 - d["model"] / d["pqc_planner"]))
     levs = sorted(red)
-    series = [("crit", S1), ("best", S2)] + ([("pqc", S3)] if all(red[l]["pqc"] for l in levs) else [])
+    series = [("road", S1), ("best", S2)] + ([("pqc", S3)] if all(red[l]["pqc"] for l in levs) else [])
     offs = [-0.19, 0.19] if len(series) == 2 else [-0.27, 0.0, 0.27]
     fig, b = plt.subplots(figsize=(width_b, 2.6))
     for i, lev in enumerate(levs):
@@ -432,7 +432,7 @@ def fig7_rules_error(width_a=ONE_COL, width_b=90 * MM):
     b.yaxis.set_major_formatter(pctfmt)
     _style(b)
     b.set_ylabel(L["red"])
-    h_c = Line2D([], [], color=S1, lw=1.6, label=L["vs_crit"])
+    h_c = Line2D([], [], color=S1, lw=1.6, label=L["vs_road"])
     h_b = Line2D([], [], color=S2, lw=1.6, label=L["vs_best3"])
     h_p = Line2D([], [], color=S3, lw=1.6, label=L["vs_pqc"])
     hs = [h_c, h_b] + ([h_p] if len(series) == 3 else []) + [h_mean]
@@ -443,7 +443,8 @@ def fig7_rules_error(width_a=ONE_COL, width_b=90 * MM):
 
 # ------------------------------------------------------------------- Fig. 8
 def fig8_hospital():
-    """Fig. 8a (avoidable exposure by team size) and Fig. 8b (value of each vendor date)."""
+    """Fig. 8a (avoidable exposure by team size, against the EU roadmap rule and the best rule)
+    and Fig. 8b (value of each vendor date)."""
     rows = load("hospital.csv")
     pl = [r for r in rows if r["experiment"] == "team" and r["variant"] == "base"]
     pv = [r for r in rows if r["experiment"] == "vendor"]
@@ -455,11 +456,11 @@ def fig8_hospital():
     pl.sort(key=lambda r: -int(r["team"]))
     xs = np.arange(len(pl))
     keys = [k for k in ["criticality", "smith", "lft", "mosca", "mosca_criticality", "roadmap"] if k in pl[0]]
-    crit = [(f(r["criticality"]) - f(r["unavoidable"])) / 1e6 for r in pl]
+    road = [(f(r["roadmap"]) - f(r["unavoidable"])) / 1e6 for r in pl]
     best = [(min(f(r[k]) for k in keys) - f(r["unavoidable"])) / 1e6 for r in pl]
     mod = [(f(r["model"]) - f(r["unavoidable"])) / 1e6 for r in pl]
     w = 0.29
-    for off, vals, col, lab in ((-w, crit, S2, L["crit"]), (0, best, S4, L["best_rule"]), (w, mod, S1, L["model"])):
+    for off, vals, col, lab in ((-w, road, S2, L["roadmap_rule"]), (0, best, S4, L["best_rule"]), (w, mod, S1, L["model"])):
         a.bar(xs + off, vals, w * 0.92, color=col, label=lab, zorder=2)
         for x, v in zip(xs + off, vals):
             a.text(x, v + 0.04, dec(f"{v:.2f}"), ha="center", va="bottom", fontsize=5.5, color=INK)
